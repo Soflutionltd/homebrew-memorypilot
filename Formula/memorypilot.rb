@@ -1,9 +1,9 @@
 class Memorypilot < Formula
   desc "Local memory layer for AI agents (MCP server)"
   homepage "https://github.com/Soflutionltd/MemoryPilot"
-  url "https://github.com/Soflutionltd/MemoryPilot/archive/refs/tags/v4.19.0.tar.gz"
-  version "4.19.0"
-  sha256 "10abe6b61bbd718a92104fc1f0085d391fb9749f3aa67e679ead83a82ee159ac"
+  url "https://github.com/Soflutionltd/MemoryPilot/archive/refs/tags/v4.20.0.tar.gz"
+  version "4.20.0"
+  sha256 "fdd857540f4d67ff723022242545654f989e6639d680907f93f09db9d43db0e5"
   license :cannot_represent # Soflution Source Available License
 
   head do
@@ -13,8 +13,8 @@ class Memorypilot < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Soflutionltd/MemoryPilot/releases/download/v4.19.0/MemoryPilot-aarch64-apple-darwin.tar.gz"
-      sha256 "ea30713156e66e4f3928a31559a58b74aa60319f4a6873b448a4429d8b78704b"
+      url "https://github.com/Soflutionltd/MemoryPilot/releases/download/v4.20.0/MemoryPilot-aarch64-apple-darwin.tar.gz"
+      sha256 "c27053557f46f805f22bd50039f480d75a72250ba0e61305276d88e283da9a39"
     end
     on_intel do
       depends_on "rust" => :build
